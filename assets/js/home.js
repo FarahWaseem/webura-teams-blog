@@ -163,8 +163,8 @@ document.addEventListener("DOMContentLoaded", function () {
             await new Promise(resolve => setTimeout(resolve, 2000));
 
             form.reset();
-            formMessage.textContent = "✅ Message sent successfully! We'll get back to you soon.";
-            formMessage.style.color = "green";
+            formMessage.textContent = "This is a demo form, so nothing was sent. Please email weburagaza@gmail.com.";
+            formMessage.style.color = "#3296fa";
         } catch (error) {
             formMessage.textContent = "❌ Something went wrong. Please try again later.";
             formMessage.style.color = "red";

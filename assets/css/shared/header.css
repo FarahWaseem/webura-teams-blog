@@ -81,6 +81,7 @@
 
 .nav-pill {
     padding: 12px 24px;
+    white-space: nowrap;
     border-radius: 50px;
     font-size: 14px;
     font-weight: 500;
